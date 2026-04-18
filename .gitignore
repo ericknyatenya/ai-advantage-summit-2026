@@ -1,0 +1,21 @@
+# OS
+.DS_Store
+Thumbs.db
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Obsidian
+.obsidian/
+
+# Private / sensitive
+*.env
+secrets.*
+private/
+
+# Temp files
+*.tmp
+*.bak
